@@ -14,3 +14,7 @@ next-env.d.ts
 .vercel
 .env*
 .superpowers/
+
+# Private working docs: stay local, never pushed
+CLAUDE.md
+AGENTS.md

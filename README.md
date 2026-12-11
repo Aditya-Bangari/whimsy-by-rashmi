@@ -2,6 +2,14 @@
 
 Mobile-first jewellery catalogue with WhatsApp checkout. Next.js + Sanity + Vercel (all free tier).
 
+**Live:** https://whimsy-by-rashmi.vercel.app
+
+<p align="center">
+  <img src=".github/screenshots/desktop-home.png" width="72%" alt="Whimsy catalogue on desktop" />
+  &nbsp;
+  <img src=".github/screenshots/mobile-home.png" width="22%" alt="Whimsy catalogue on a phone" />
+</p>
+
 ## Develop
 
 ```bash
